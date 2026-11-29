@@ -57,6 +57,7 @@
   var frame = document.getElementById("playerFrame");
   var pTitle = document.getElementById("playerTitle");
   var pMeta = document.getElementById("playerMeta");
+  var pInfo = document.getElementById("playerInfo");
   var lastFocus = null;
 
   function el(tag, cls, text) {
@@ -70,6 +71,8 @@
     lastFocus = trigger;
     pTitle.textContent = project.title;
     pMeta.textContent = project.credit || project.meta || "";
+    pInfo.textContent = project.info || "";
+    pInfo.hidden = !project.info;
     frame.src = src;
     if (typeof player.showModal === "function") player.showModal();
     else player.setAttribute("open", "");
