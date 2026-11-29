@@ -37,7 +37,7 @@ const PROJECTS = [
   {
     title: "materiał promocyjny dla fundacji vet-alert",
     meta: "2026 · motion graphics, color grading, voice over · after effects",
-    credit: "facebook: @VetAlert"
+    credit: "facebook: @VetAlert",
     video: "https://youtu.be/3BLXt4EHPhc",
     thumb: "assets/thumbs/fundacja.gif",
     tone: 4
