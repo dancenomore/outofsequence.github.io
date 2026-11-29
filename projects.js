@@ -13,7 +13,7 @@ const PROJECTS = [
   {
     title: "tell me i'm your human being",
     meta: "2026 · after effects · masking, rotobrush, text effects, color grading",
-    credit: "Footage: Arcane: League of Legends. Music: 5 Seconds of Summers, "istillfeelthesame".",
+    credit: "Footage: Arcane: League of Legends. Music: 5 Seconds of Summer, istillfeelthesame.",
     video: "https://youtu.be/yRbKJjaAHEk",
     thumb: "assets/thumbs/caitvi.gif",
     tone: 1
@@ -29,7 +29,7 @@ const PROJECTS = [
   {
     title: "the cycle of violence will never stop",
     meta: "2026 · masking, color grading, text effects· after effects",
-    credit: "Footage: Arcane: League of Legends. Musik: Tchaikovsky, Swan Lake, Op. 20, Act II: No. 10, Scène",
+    credit: "Footage: Arcane: League of Legends. Music: Tchaikovsky, Swan Lake, Op. 20, Act II: No. 10, Scène",
     video: "https://youtu.be/u28hObZHLzI",
     thumb: "assets/thumbs/caitlynblackswan.gif",
     tone: 3
