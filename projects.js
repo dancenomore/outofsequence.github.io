@@ -11,33 +11,32 @@
 // =====================================================
 const PROJECTS = [
   {
-    title: "static lullaby",
-    meta: "2026 · edit, comp, grade · after effects",
-    credit: "Footage: [source]. Music: [artist, song].",
+    title: "tell me i'm your human being",
+    meta: "2026 · after effects · masking, rotobrush, text effects, color grading",
+    credit: "Footage: Arcane: League of Legends. Music: 5 Seconds of Summers, "istillfeelthesame".",
     video: "",
     thumb: "",
     tone: 1
   },
   {
-    title: "things i couldn’t say",
-    meta: "2026 · kinetic type · after effects",
+    title: "blackpink in your area",
+    meta: "2025 · after effects · masking, voice over, color grading, sound design",
     credit: "Footage: [source]. Music: [artist, song].",
     video: "",
     thumb: "",
     tone: 2
   },
   {
-    title: "3 a.m.",
-    meta: "2025 · music edit · edit, color",
-    credit: "Footage: [source]. Music: [artist, song].",
+    title: "the cycle of violence will never stop",
+    meta: "2026 · masking, color grading, text effects· after effects",
+    credit: "Footage: Arcane: League of Legends. Musik: Tchaikovsky, Swan Lake, Op. 20, Act II: No. 10, Scène",
     video: "",
     thumb: "",
     tone: 3
   },
   {
-    title: "soft static",
-    meta: "2026 · transitions reel · after effects",
-    credit: "Footage: [source].",
+    title: "materiał promocyjny dla fundacji vet-alert",
+    meta: "2026 · motion graphics, color grading, voice over · after effects",
     video: "",
     thumb: "",
     tone: 4
