@@ -14,7 +14,7 @@ const PROJECTS = [
     title: "tell me i'm your human being",
     meta: "2026 · after effects · masking, rotobrush, text effects, color grading",
     credit: "Footage: Arcane: League of Legends. Music: 5 Seconds of Summer, istillfeelthesame.",
-    info: "eng: working on this project made me look more into my skills as a storyteller, as well as editor. the masking part was challenging, both technically, and storytelling-ly. i aimed to make the viewer understand the feelings of the characters portrayed, even if they did not watch the show · pl: praca nad tym projektem pozwoliła mi lepiej przyjrzeć się swoim umiejętnościom zarówno w zakresie opowiadania historii, jak i montażu. maskowanie okazało się wyzwaniem nie tylko technicznym, ale też narracyjnym. zależało mi na tym, by widz mógł zrozumieć i poczuć emocje przedstawionych postaci, nawet jeśli nie znał serialu, z którego pochodziły sceny.",
+    info: "eng: working on this project made me look more into my skills as a storyteller, as well as editor. the masking part at around 0:11 was challenging, both technically, and storytelling-ly. i aimed to make the viewer understand the feelings of the characters portrayed, even if they did not watch the show · pl: praca nad tym projektem pozwoliła mi lepiej przyjrzeć się swoim umiejętnościom zarówno w zakresie opowiadania historii, jak i montażu. maskowanie w ok. 11s okazało się wyzwaniem nie tylko technicznym, ale też narracyjnym. zależało mi na tym, by widz mógł zrozumieć i poczuć emocje przedstawionych postaci, nawet jeśli nie znał serialu, z którego pochodziły sceny.",
     video: "https://youtu.be/yRbKJjaAHEk",
     thumb: "assets/thumbs/caitvi.gif",
     tone: 1
