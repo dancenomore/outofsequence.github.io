@@ -41,7 +41,7 @@ const PROJECTS = [
     title: "materiał promocyjny dla fundacji vet-alert",
     meta: "2026 · motion graphics, color grading, voice over · after effects",
     credit: "facebook: @VetAlert",
-    info: "Write anything you want here: the story behind the edit, how long it took, what you learned.",
+    info: "pl: materiał promocyjny dla fundacji vet-alert w ramach nadchodzącej kampanii 1,5%. spot opiera się głównie na motion graphics, i wykorzystuje materiały royalty-free. przy pracy nad spotem miałam okazję popracować nad wykorzystaniem funkcji kamery 3d w after effects · eng: Promotional video for the vet-alert foundation, created as part of its upcoming 1.5% tax donation campaign. The video is primarily based on motion graphics and uses royalty-free assets. Working on this project gave me the opportunity to explore and experiment with after effects' 3d camera features.",
     video: "https://youtu.be/3BLXt4EHPhc",
     thumb: "assets/thumbs/fundacja.gif",
     tone: 4
