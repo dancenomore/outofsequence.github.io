@@ -20,15 +20,6 @@ const PROJECTS = [
     tone: 1
   },
   {
-    title: "blackpink in your area",
-    meta: "2025 · after effects · masking, voice over, color grading, sound design",
-    credit: "Footage: [source]. Music: [artist, song].",
-    info: "eng: this project helped me understand sound design, and combining a voice over with audiovisuals without making it feel overwhelming for the viewer. i had to rethink and often change parts of this project to best fit the narrative, and help the viewer understand the impact of a group they may not know · pl: ten projekt pozwolił mi lepiej zrozumieć sound design i to, jak łączyć voice-over z obrazem i dźwiękiem, żeby nie przytłoczyć odbiorcy. w trakcie pracy wielokrotnie wracałam do poszczególnych fragmentów i zmieniałam je tak, aby jak najlepiej wspierały narrację i pozwalały widzowi zrozumieć znaczenie oraz wpływ grupy, o której być może wcześniej nie słyszał.",
-    video: "https://youtu.be/oyrK90RbS_w",
-    thumb: "assets/thumbs/blackpink.gif",
-    tone: 2
-  },
-  {
     title: "the cycle of violence will never stop",
     meta: "2026 · masking, color grading, text effects· after effects",
     credit: "Footage: Arcane: League of Legends. Music: Tchaikovsky, Swan Lake, Op. 20, Act II: No. 10, Scène",
